@@ -1,10 +1,3 @@
----
-layout: page
-title: building bespoke
-parent: guides
-has_toc: false
----
-
 # building bespoke from source
 <br>
 
