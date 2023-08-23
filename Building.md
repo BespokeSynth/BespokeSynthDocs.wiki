@@ -1,5 +1,4 @@
-# building bespoke from source
-<br>
+# Building BespokeSynth from source
 
 Building Bespoke from source is easy and fun! The basic cmake prescription gives you a completed
 executable which is ready to run on your system in many cases.
@@ -13,7 +12,7 @@ cmake --build ignore/build --parallel 4 --config Release
 
 This will produce a release build in `ignore/build/Source/BespokeSynth_artefacts`.
 
-## required tools
+## Required tools
 
 To be able to build you will need a few things, depending on your OS.
 
@@ -30,7 +29,7 @@ All systems require an install of [Git](https://git-scm.com/downloads) and [CMak
 * On **Linux** you probably already have everything (gcc, git, etc...), but you will need to install required packages. The full list we
 install on a fresh ubuntu 20 box are listed in the azure-pipelines.yml
 
-## optional cmake commands
+## Optional cmake commands
 
 There are a few useful options to the *first* cmake command which many folks choose to use.
 
