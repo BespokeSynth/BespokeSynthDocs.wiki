@@ -4,7 +4,7 @@
 
 ### [Offical Documentation](https://www.bespokesynth.com/docs)
 
-[BespokeSynth Quick Reference](https://github.com/BespokeSynth/BespokeSynthDocs/blob/main/images/bespoke_quick_reference.png)
+![BespokeSynth Quick Reference](https://github.com/BespokeSynth/BespokeSynthDocs/blob/main/images/bespoke_quick_reference.png)
 
 You can find the most recent builds for Mac/Windows/Linux at [bespokesynth.com](https://www.bespokesynth.com), or in the [Releases](https://github.com/BespokeSynth/BespokeSynth/releases) section on GitHub.
 
