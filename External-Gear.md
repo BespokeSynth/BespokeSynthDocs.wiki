@@ -10,8 +10,8 @@ You need:
 
 See it in action:
 
-![](images/external_gear.png)
+![](https://github.com/BespokeSynth/BespokeSynthDocs/blob/main/images/external_gear.png)
 
 How it looks in real world:
 
-![](images/DSC_0021.JPG)
+![](https://github.com/BespokeSynth/BespokeSynthDocs/blob/main/images/DSC_0021.JPG)
