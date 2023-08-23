@@ -1,21 +1,13 @@
----
-layout: page
-title: using vocoder
-parent: guides
-has_toc: false
----
+# Using Vocoder
 
-# using vocoder
-<br>
+You need these modules:
 
-you need these modules:
-
-- `input` for your microphone input
-- your `oscillator` (or VST plugin) to feed your synth audio into `vocodercarrier`, which turns it into carrier signal
-- `vocoder` or `fftvocoder` itself
+-   `input` for your microphone input
+-   your `oscillator` (or VST plugin) to feed your synth audio into `vocodercarrier`, which turns it into carrier signal
+-   `vocoder` or `fftvocoder` itself
 
 Vocoder needs to be connected both to `input` and `vocodercarrier` modules.
 
 Enjoy your robot voice!
- 
-![](images/vocoder.png)
+
+![](https://github.com/BespokeSynth/BespokeSynthDocs/blob/main/images/vocoder.png)
