@@ -26,7 +26,7 @@ There you can find where to look when you are looking for something:
 
 ## Cable types
 
-### Note
+### Note (orange)
 Note cables carry the following data:
 - Note as a number from 0 to 127 similar to the MIDI standard
 - Velocity as a number from 0 to 127 similar to the MIDI standard
@@ -37,7 +37,7 @@ Note cables carry the following data:
   - Pressure (also known as after touch)
   - Pan as a number between -1 and 1 allowing per note panning
 
-### Pulse
+### Pulse (yellow)
 Pulse cables carry the following data:
 - Velocity as a number from 0 to 127 similar to the MIDI standard
 - Flag with the following options:
@@ -49,14 +49,16 @@ Pulse cables carry the following data:
    - Align
    - Repeat
 
-### Audio
+### Audio (cyan)
 Audio cables hold either a single channel or a stereo pair of audio.
 
-### Modulation
+### Modulation (light purple)
 There are two types of modulation cable one is referred to as a "value setter" cable which you can see in action with the `valuesetter` module and a couple of others. And the other modulation cable type you can see in for instance the `macroslider` module.
 
 The difference is slight and usually you don't actually need to know that they are different but value setter cables usually need to be triggered to send their value to the target while the other always sets the value immediately.
 
+### Special (grey)
+There are some cables that have completely custom behavior such as the `snapshots` module connector or the `looperrecorder` looper connection cables.
 
 ## Copying modules
 
