@@ -1,5 +1,3 @@
-# Scripting Reference
-
 The script module takes python code as input. Any python code and imports should work fine.
 This document describes the specific calls you get from bespoke and can make into bespoke.
 
